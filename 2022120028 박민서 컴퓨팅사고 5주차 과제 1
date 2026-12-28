@@ -1,0 +1,5 @@
+tall = int(input())
+if tall >= 135:
+    print("이용이 가능하다.")
+else:
+    print("이용이 불가능하다.")
